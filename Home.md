@@ -3,7 +3,6 @@
 ## INDEX
 
 + Frontend Development (HTML5, CSS3, JavaScript ES6, Wordpress)
-+ HTML5 + CSS3
 + Bootstrap
 + jQuery
 + Node.JS
