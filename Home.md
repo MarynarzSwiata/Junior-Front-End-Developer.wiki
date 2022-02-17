@@ -1,7 +1,5 @@
 # Welcome to the Junior-Front-End-Developer wiki!
 
-## INDEX
-
 + Frontend Development (HTML5, CSS3, JavaScript ES6, Wordpress)
 + Bootstrap
 + jQuery
