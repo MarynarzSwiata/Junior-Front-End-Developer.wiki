@@ -1,4 +1,4 @@
-# Welcome to the Junior Front End Developer Learning Process
+**Welcome to the Junior Front End Developer Learning Process**
 
 + Frontend Development (HTML5, CSS3, JavaScript ES6, Wordpress)
 + Bootstrap
